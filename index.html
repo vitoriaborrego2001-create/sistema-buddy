@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buddy | Onboarding Beauty Brazil</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="hero-panel">
+        <p class="eyebrow">Beauty Brazil • AskHR</p>
+        <h1>Buddy, o chatbot de onboarding que responde como um colega de RH.</h1>
+        <p class="hero-copy">
+          Este prototipo organiza as principais duvidas de entrada em seis frentes:
+          pagamentos, ponto, beneficios, contatos, carreira e politicas internas.
+        </p>
+
+        <div class="pillars">
+          <button class="pillar-card topic-trigger" data-topic="salario">
+            <span>Pagamentos</span>
+            <strong>Salario, holerite e reembolso</strong>
+          </button>
+          <button class="pillar-card topic-trigger" data-topic="ponto">
+            <span>Jornada</span>
+            <strong>PontoMais, ajustes e intervalo</strong>
+          </button>
+          <button class="pillar-card topic-trigger" data-topic="beneficios">
+            <span>Beneficios</span>
+            <strong>VR, VA, plano e Gympass</strong>
+          </button>
+          <button class="pillar-card topic-trigger" data-topic="contatos">
+            <span>Contatos</span>
+            <strong>Organograma, documentos e RH</strong>
+          </button>
+          <button class="pillar-card topic-trigger" data-topic="carreira">
+            <span>Carreira</span>
+            <strong>Feedback e verba de educacao</strong>
+          </button>
+          <button class="pillar-card topic-trigger" data-topic="politicas">
+            <span>Politicas</span>
+            <strong>Dress code, desconto e despesas</strong>
+          </button>
+        </div>
+
+        <div class="note-card">
+          <p class="note-label">Tom do bot</p>
+          <p>
+            Leve, direto e util. Quando a resposta depende de uma acao humana,
+            Buddy indica o canal certo em vez de inventar um processo.
+          </p>
+        </div>
+      </aside>
+
+      <main class="chat-panel">
+        <header class="chat-header">
+          <div>
+            <p class="chat-label">Assistente de onboarding</p>
+            <h2>Converse com o Buddy</h2>
+          </div>
+          <button id="reset-chat" class="ghost-button" type="button">Reiniciar</button>
+        </header>
+
+        <section class="quick-actions" aria-label="Perguntas frequentes">
+          <button class="chip topic-trigger" data-query="Quando cai o salario?">Quando cai o salario?</button>
+          <button class="chip topic-trigger" data-query="Onde vejo o holerite?">Onde vejo o holerite?</button>
+          <button class="chip topic-trigger" data-query="Esqueci de bater o ponto">Esqueci de bater o ponto</button>
+          <button class="chip topic-trigger" data-query="Como incluir dependente no plano de saude?">Como incluir dependente no plano de saude?</button>
+          <button class="chip topic-trigger" data-query="Como pedir declaracao de vinculo?">Como pedir declaracao de vinculo?</button>
+          <button class="chip topic-trigger" data-query="Qual e o dress code?">Qual e o dress code?</button>
+        </section>
+
+        <section id="chat-log" class="chat-log" aria-live="polite"></section>
+
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="chat-input">Digite sua pergunta</label>
+          <input
+            id="chat-input"
+            name="chat-input"
+            type="text"
+            placeholder="Pergunte sobre salario, ponto, beneficios, contatos..."
+            autocomplete="off"
+          />
+          <button type="submit">Enviar</button>
+        </form>
+
+        <footer class="chat-footer">
+          Conteudo baseado no documento de referencia de RH da Beauty Brazil.
+        </footer>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
